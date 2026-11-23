@@ -45,7 +45,7 @@ ML/Data Engineer с 4+ годами опыта в крупном ритейле.
 
 ## Образование и дополнительное обучение
 - Skillfactory — сертифицированные курсы по Machine Learning и Deep Learning
-- Сертификаты в GitHub-портфолио: [AddDon1/data-platform-portfolio](https://github.com/AddDon1/data-platform-portfolio)
+- Сертификаты и демо-версии проектов в GitHub-портфолио: [AddDon1/data-platform-portfolio](https://github.com/AddDon1/data-platform-portfolio)
 
 ---
 
